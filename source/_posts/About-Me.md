@@ -29,7 +29,7 @@ My work has found confirmed bugs in AMD Vitis HLS and in the HW-CBMC model check
 
 ## Publications
 
-- **Leiqi Ye**, Yixuan Li, Guy Frankel, Jianyi Cheng, and Elizabeth Polgreen. 2026. Unlocking Hardware Verification with Oracle Guided Synthesis. *Formal Methods in System Design (FMSD)*. Invited journal extension of FMCAD '25. To appear. [Repo](https://github.com/lichye/smartVerilog)
+- **Leiqi Ye**, Yixuan Li, Guy Frankel, Jianyi Cheng, and Elizabeth Polgreen. 2026. Unlocking Hardware Verification with Oracle Guided Synthesis. *Formal Methods in System Design (FMSD)*. To appear.
 
 - **Leiqi Ye**, Guy Frankel, Jianyi Cheng, and Elizabeth Polgreen. 2026. Massively Parallel Mining of Specifications for Hardware Designs. In *Proceedings of the 38th International Conference on Computer Aided Verification (CAV '26)*. [PDF](attaches/2026CAV_Camera.pdf) [Repo](https://github.com/lichye/smartVerilog)
 
