@@ -8,9 +8,11 @@ permalink: title/
 
 I am a third-year PhD student in Computer Science at the University of Edinburgh, advised by [**Dr. Jianyi Cheng**](https://jianyicheng.github.io/) and [**Dr. Elizabeth Polgreen**](https://polgreen.github.io/). Before my PhD, I studied at the University of Michigan, where I worked with [**Prof. Yatin Manerkar**](https://web.eecs.umich.edu/~manerkar/).
 
-I work on **hardware formal verification**. My research automates the two tasks that still need an expert: writing specifications and decomposing whole-chip proofs. The goal is to keep real-scale, LLM-optimized designs trustworthy.
+I work on **hardware formal verification**. My research automates the two tasks that still rely on human experts: writing specifications and decomposing whole-chip proofs. The goal is to keep real-scale modern AI hardware trustworthy.
 
-My work has found confirmed bugs in AMD Vitis HLS and in the HW-CBMC model checker. In the winter of 2025–26 I was an Applied Scientist Intern at AWS Annapurna Labs, where I formally verified Trainium chip designs.
+My work has uncovered confirmed bugs in AMD Vitis HLS and the HW-CBMC model checker. In winter 2025–26, I was an Applied Scientist Intern at AWS Annapurna Labs, where I formally verified Trainium chip designs.
+
+I am looking for research or applied scientist roles in hardware formal verification across industry and academia.
 
 ## News
 
