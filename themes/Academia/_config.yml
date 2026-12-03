@@ -30,7 +30,7 @@ social_links:
   fab fa-github: https://github.com/lichye
   # fab fa-stack-overflow: /
   fab fa-linkedin: https://www.linkedin.com/in/leiqi-ye-5a3a2b207/
-  fas fa-graduation-cap: https://scholar.google.com/citations?user=5Jpc09YAAAAJ&hl=en
+  fas fa-graduation-cap: https://scholar.google.com/citations?hl=en&user=j1MEzKMAAAAJ
   fab fa-orcid: https://orcid.org/0009-0006-6026-4632
   # fab fa-weibo: /
   # fab fa-weixin: /
@@ -43,7 +43,7 @@ social_links:
 e_social:
   enable: false
 e_social_links:
-  Google Scholar: / || fas fa-graduation-cap
+  Google Scholar: https://scholar.google.com/citations?hl=en&user=j1MEzKMAAAAJ || fas fa-graduation-cap
   ORCID: / || fab fa-orcid
 
 # CV download link
