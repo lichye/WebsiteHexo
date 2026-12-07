@@ -64,7 +64,7 @@ html(lang=config.language)
         !=favicon_tag(config.favicon || theme.favicon || '/favicon.ico')
         each item in theme.CDN_USE.css
             link(rel='stylesheet', href=url_for(item))
-        if is_home() && theme.hero && theme.hero.enable
+        if (is_home() && theme.hero && theme.hero.enable) || (theme.pipeline && theme.pipeline.enable && page.path === theme.pipeline.page)
             noscript
                 style .hero{display:none}
     body
@@ -80,3 +80,5 @@ html(lang=config.language)
             script(src=url_for(item))
         if theme.hero && theme.hero.enable
             script(src=url_for('/js/hero.js'))
+        if theme.pipeline && theme.pipeline.enable
+            script(src=url_for('/js/pipeline.js'))

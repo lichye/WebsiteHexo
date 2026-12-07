@@ -168,6 +168,28 @@
   .hero-canvas
     height: 180px
 
+.page .hero-bar .pipe-modes
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  gap: 0.6rem
+
+.page .hero-bar .pipe-mode
+  padding: 0 0.6rem
+  background: transparent
+  border: 1px solid #e3e6e8
+  border-radius: 3px
+  cursor: pointer
+  color: #5c6266
+  &:hover
+    border-color: #bdc1c4
+  &[aria-pressed="true"]
+    color: #096494
+    border-color: #096494
+  &:focus-visible
+    outline: 2px solid #096494
+    outline-offset: 2px
+
 // The status keeps two lines reserved (min-height: 3em above) unless the
 // hero itself is wide: the sidebar, not the viewport, decides the room.
 // At 480px the status column holds about 60 characters; statuses are at

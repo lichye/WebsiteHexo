@@ -57,6 +57,12 @@ cv_dl:
 hero:
   enable: true
 
+# Software page figure (themes/Academia/source/js/pipeline.js): crisp's
+# RTL -> automaton -> SMT pipeline, shown above the page content.
+pipeline:
+  enable: true
+  page: software/index.html
+
 # Box-shadow
 # display box-shadow on page or not
 box_shadow:

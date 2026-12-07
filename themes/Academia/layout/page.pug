@@ -3,4 +3,6 @@ extends includes/layout
 block content
     .page(itemscope itemtype='http://schema.org/CreativeWork')
         h2.page-title!= page.title
+        if theme.pipeline && theme.pipeline.enable && page.path === theme.pipeline.page
+            include includes/pipeline.pug
         article!= page.content

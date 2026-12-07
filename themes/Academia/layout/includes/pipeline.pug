@@ -1,0 +1,13 @@
+//- Software page figure: crisp's pipeline, drawn by /js/pipeline.js.
+figure.hero(data-pipeline aria-labelledby='pipeline-desc')
+    canvas.hero-canvas(aria-hidden='true')
+    figcaption.hero-bar
+        span#pipeline-desc.sr-only Animated diagram of the crisp pipeline: a SystemVerilog design with an assertion is lowered to an automaton, reduced by cone of influence and a cutpoint, and checked by an SMT solver. A proved run uses k-induction: the base case and the inductive step are both UNSAT. A counterexample run finds a SAT base case and maps the trace back to the RTL.
+        span.hero-live.sr-only(aria-live='polite' aria-atomic='true')
+        span.hero-status(aria-hidden='true') RTL &rarr; automaton &rarr; SMT solver
+        button.hero-toggle(type='button' aria-pressed='false' aria-label='Pause animation' title='Pause animation')
+            i.fas.fa-pause(aria-hidden='true')
+        span.hero-hint.pipe-modes(role='group' aria-label='Choose a run')
+            span(aria-hidden='true') run:
+            button.pipe-mode(type='button' data-mode='proved' aria-pressed='true') proved
+            button.pipe-mode(type='button' data-mode='cex' aria-pressed='false') counterexample
