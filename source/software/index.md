@@ -2,14 +2,20 @@
 title: Software
 ---
 
-## Tools
+## Crisp
 
-- **SMART** mines SystemVerilog assertions from Verilog designs and emits only the assertions it proves. The parallel mode is the MAPminer algorithm. [Repo](https://github.com/lichye/smartVerilog) · FMCAD 2025, CAV 2026
+[**Crisp**](https://github.com/Chip-shop/crisp) is a formal verification tool for the LLM era, built on three pillars:
 
-- **UCLID5** is UC Berkeley's model checker. I wrote its floating-point support and its symbolic evaluator. [Repo](https://github.com/uclid-org/uclid)
+- **Cheap**: one executable with the EBMC engine linked in, driven by a short task file.
+- **Real proofs**: sound, unbounded proof modes and certified counterexamples, with optional independently replayable certificates.
+- **Fast failure feedback**: rapid, structured diagnostics (exit codes, result tables, counterexample waveforms) for tight iteration loops.
 
-## Bugs found by formal verification
+Crisp verifies SystemVerilog natively, proves whole-chip properties compositionally (`mode compose`, with cutpoints and assume-guarantee obligations), and integrates specification mining and slicing.
 
-- **AMD Vitis HLS 2025.1**: confirmed miscompilation. The generated RTL can report completion right after reset, before it has done any work. [Reproducer](https://github.com/lichye/vitis-hls-reset-repro)
+## Components
 
-- **HW-CBMC**: confirmed soundness bugs in the Verilog frontend. [Issue](https://github.com/diffblue/hw-cbmc/issues/880)
+Under [Chip-shop](https://github.com/Chip-shop):
+
+- [**malt**](https://github.com/Chip-shop/malt): SystemVerilog assertion miner (SMART / MAPminer; FMCAD 2025, CAV 2026, FMSD 2026) that mines hardware invariants and proves them.
+- [**slice**](https://github.com/Chip-shop/slice): hardware slicing and local-verification engine.
+- **Solver and model-checker forks**: [ebmc](https://github.com/Chip-shop/ebmc), [cvc5](https://github.com/Chip-shop/cvc5), and [cbmc](https://github.com/Chip-shop/cbmc), maintained with cutpoints (in EBMC) and upstream fix contributions such as [cvc5/cvc5#13281](https://github.com/cvc5/cvc5/pull/13281).
