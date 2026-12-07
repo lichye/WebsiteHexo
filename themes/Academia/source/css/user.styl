@@ -59,3 +59,125 @@
 .post-date
   margin-right: 0.8em
   font-variant-numeric: tabular-nums
+
+/* --- Homepage hero: reachability animation (js/hero.js) --- */
+.sr-only
+  position: absolute !important
+  width: 1px
+  height: 1px
+  margin: -1px
+  padding: 0
+  overflow: hidden
+  clip: rect(0 0 0 0)
+  white-space: nowrap
+  border: 0
+
+.hero
+  margin: 0 1.2rem 1.2rem
+  padding: 0
+  container-type: inline-size
+  container-name: hero
+
+.hero-canvas
+  display: block
+  outline: none
+  width: 100%
+  height: 136px
+  touch-action: manipulation
+  -webkit-tap-highlight-color: transparent
+  &.is-pointing
+    cursor: pointer
+  &:focus-visible
+    outline: 2px solid #096494
+    outline-offset: 2px
+
+// Grid keeps the toggle anchored top-right; the status row reserves its
+// height (two lines on phones, one line wider) so nothing below it moves
+// when the status text changes.
+.page .hero-bar
+  display: grid
+  // Fixed toggle column: an auto column would be sized by the spanning hint.
+  grid-template-columns: minmax(0, 1fr) 26px
+  grid-template-areas: "status toggle" "hint hint"
+  column-gap: 1.6rem
+  row-gap: 0.2rem
+  align-items: start
+  margin-top: 0.8rem
+  padding-top: 0.6rem
+  border-top: 1px solid #f2f3f3
+
+.page .hero-bar
+.page .hero-bar *
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace !important
+  font-size: 12px !important
+  line-height: 1.5 !important
+  color: #5c6266
+
+.page .hero-status
+  grid-area: status
+  min-width: 0
+  min-height: 3em
+  overflow-wrap: anywhere
+  font-variant-numeric: tabular-nums
+
+.page .hero-hint
+  grid-area: hint
+.page .hero-bar .hero-hint *
+  color: #687076
+
+.hero-hint-coarse
+  display: none
+
+@media (hover: none)
+  .hero-hint-fine
+    display: none
+  .hero-hint-coarse
+    display: inline
+
+.page .hero-toggle
+  grid-area: toggle
+  display: inline-flex
+  align-items: center
+  justify-content: center
+  width: 26px
+  height: 22px
+  padding: 0
+  background: transparent
+  border: 1px solid #e3e6e8
+  border-radius: 3px
+  cursor: pointer
+  transition: border-color 0.2s ease-in-out
+  &[hidden]
+    display: none
+  .fas
+    font-family: "Font Awesome 5 Free" !important
+    font-weight: 900
+    font-size: 9px !important
+    transition: color 0.2s ease-in-out
+  &:hover
+    border-color: #bdc1c4
+    .fas
+      color: #c62641
+  &:focus-visible
+    outline: 2px solid #096494
+    outline-offset: 2px
+
+@media (min-width: 34em)
+  .hero
+    margin: 0 3.6rem 0.4rem
+  .hero-canvas
+    height: 180px
+
+// The status keeps two lines reserved (min-height: 3em above) unless the
+// hero itself is wide: the sidebar, not the viewport, decides the room.
+// At 480px the status column holds about 60 characters; statuses are at
+// most about 40. Browsers without container queries keep two lines.
+@css {
+  @container hero (min-width: 480px) {
+    .page .hero-status { min-height: 1.5em; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce)
+  .page .hero-toggle
+    display: none

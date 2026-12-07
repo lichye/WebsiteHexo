@@ -1,0 +1,12 @@
+//- Homepage hero: reachability animation drawn by /js/hero.js.
+figure.hero(data-hero aria-labelledby='hero-desc')
+    canvas.hero-canvas(tabindex='0' role='application' aria-roledescription='state graph' aria-label='State graph. Left and Right arrows step through every state, Up and Down change row, Home and End jump to the first and last state; Enter or Space re-runs reachability from the selected state.')
+    figcaption.hero-bar
+        span#hero-desc.sr-only Animated illustration: a model checker explores a state graph and either reaches a fixpoint or finds a counterexample trace.
+        span.hero-live.sr-only(aria-live='polite' aria-atomic='true')
+        span.hero-status(aria-hidden='true') reachability
+        button.hero-toggle(type='button' aria-pressed='false' aria-label='Pause animation' title='Pause animation')
+            i.fas.fa-pause(aria-hidden='true')
+        span.hero-hint(aria-hidden='true')
+            span.hero-hint-fine click a state, or use arrow keys + Enter, to re-run from it
+            span.hero-hint-coarse tap a state to re-run from it

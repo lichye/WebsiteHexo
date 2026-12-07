@@ -52,6 +52,11 @@ cv_dl:
   dir: /attaches/CV.pdf
   description: My Detail CV.
 
+# Homepage hero animation (themes/Academia/source/js/hero.js):
+# a model checker exploring a routed state graph. Set enable to false to remove it.
+hero:
+  enable: true
+
 # Box-shadow
 # display box-shadow on page or not
 box_shadow:

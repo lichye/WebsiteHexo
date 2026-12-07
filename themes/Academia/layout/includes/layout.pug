@@ -64,6 +64,9 @@ html(lang=config.language)
         !=favicon_tag(config.favicon || theme.favicon || '/favicon.ico')
         each item in theme.CDN_USE.css
             link(rel='stylesheet', href=url_for(item))
+        if is_home() && theme.hero && theme.hero.enable
+            noscript
+                style .hero{display:none}
     body
         header#page_header
             include ./header.pug
@@ -75,3 +78,5 @@ html(lang=config.language)
             include ./footer.pug
         each item in theme.CDN_USE.js
             script(src=url_for(item))
+        if theme.hero && theme.hero.enable
+            script(src=url_for('/js/hero.js'))
