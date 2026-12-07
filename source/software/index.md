@@ -2,20 +2,20 @@
 title: Software
 ---
 
-## Crisp
+All active tools live under the [Chip-shop](https://github.com/Chip-shop) organization.
 
-[**Crisp**](https://github.com/Chip-shop/crisp) is a formal verification tool for the LLM era, built on three pillars:
+## [crisp](https://github.com/Chip-shop/crisp)
 
-- **Cheap**: one executable with the EBMC engine linked in, driven by a short task file.
-- **Real proofs**: sound, unbounded proof modes and certified counterexamples, with optional independently replayable certificates.
-- **Fast failure feedback**: rapid, structured diagnostics (exit codes, result tables, counterexample waveforms) for tight iteration loops.
+**crisp** is a formal verification tool for the LLM era, built around three goals:
 
-Crisp verifies SystemVerilog natively, proves whole-chip properties compositionally (`mode compose`, with cutpoints and assume-guarantee obligations), and integrates specification mining and slicing.
+- **Cheap**: lightweight setup and low compute cost, driven by a single short task file.
+- **Real proofs**: sound, unbounded proofs—never passing bounded checks off as proofs.
+- **Fast failure feedback**: rapid counterexamples and structured diagnostics for tight iteration loops.
+
+It verifies SystemVerilog natively, supports compositional whole-chip proofs (`mode compose`), and integrates specification mining and slicing.
 
 ## Components
 
-Under [Chip-shop](https://github.com/Chip-shop):
-
-- [**malt**](https://github.com/Chip-shop/malt): SystemVerilog assertion miner (SMART / MAPminer; FMCAD 2025, CAV 2026, FMSD 2026) that mines hardware invariants and proves them.
-- [**slice**](https://github.com/Chip-shop/slice): hardware slicing and local-verification engine.
-- **Solver and model-checker forks**: [ebmc](https://github.com/Chip-shop/ebmc), [cvc5](https://github.com/Chip-shop/cvc5), and [cbmc](https://github.com/Chip-shop/cbmc), maintained with cutpoints (in EBMC) and upstream fix contributions such as [cvc5/cvc5#13281](https://github.com/cvc5/cvc5/pull/13281).
+- [**malt**](https://github.com/Chip-shop/malt) — SystemVerilog specification miner (SMART / MAPminer; FMCAD 2025, CAV 2026, FMSD 2026).
+- [**slice**](https://github.com/Chip-shop/slice) — Hardware slicing and local-verification engine.
+- **Customized tool forks** — Maintained forks of well-known model checkers and solvers ([ebmc](https://github.com/Chip-shop/ebmc), [cbmc](https://github.com/Chip-shop/cbmc), [cvc5](https://github.com/Chip-shop/cvc5), [bitwuzla](https://github.com/Chip-shop/bitwuzla), [cadical](https://github.com/Chip-shop/cadical), and [iverilog](https://github.com/Chip-shop/iverilog)) tailored for hardware verification, with fixes contributed upstream.
