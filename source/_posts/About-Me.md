@@ -4,9 +4,7 @@ academia: true
 date: 2026-04-25
 permalink: title/
 ---
-# Leiqi Ye
-
-I am a third-year PhD student in Computer Science at the University of Edinburgh, advised by [**Dr. Jianyi Cheng**](https://jianyicheng.github.io/) and [**Dr. Elizabeth Polgreen**](https://polgreen.github.io/). Previously, I earned my B.S. at the University of Michigan, working with [**Prof. Yatin Manerkar**](https://web.eecs.umich.edu/~manerkar/).
+I am a third-year PhD student in Computer Science at the University of Edinburgh, advised by [**Prof. Jianyi Cheng**](https://jianyicheng.github.io/) and [**Prof. Elizabeth Polgreen**](https://polgreen.github.io/). Previously, I earned my B.S. at the University of Michigan, working with [**Prof. Yatin Manerkar**](https://web.eecs.umich.edu/~manerkar/).
 
 I work on **formal verification for real-scale AI hardware**, automating specification mining and whole-chip proof decomposition. Previously, I was an Applied Scientist Intern at AWS Annapurna Labs (Winter 2025–26), formally verifying Trainium designs. My work has uncovered confirmed bugs in AMD Vitis HLS and HW-CBMC.
 

@@ -6,7 +6,7 @@ All active tools live under the [Chip-shop](https://github.com/Chip-shop) organi
 
 ## [crisp](https://github.com/Chip-shop/crisp)
 
-**crisp** is a formal verification tool for the LLM era, built around three goals:
+A formal verification tool for the LLM era, built around three goals:
 
 - **Cheap**: lightweight setup and low compute cost, driven by a single short task file.
 - **Real proofs**: sound, unbounded proofs—never passing bounded checks off as proofs.
