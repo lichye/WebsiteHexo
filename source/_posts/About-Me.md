@@ -12,6 +12,7 @@ I welcome research collaborations and discussions across academia and industry i
 
 ## News
 
+- 2026/12   *Unlocking Hardware Verification with Oracle Guided Synthesis* published online in **FMSD** ([Paper](https://rdcu.be/bL7sqLAfhZQa)).
 - 2026/11   Journal version of *Unlocking Hardware Verification with Oracle Guided Synthesis* accepted at **FMSD**.
 - 2026/07   Presented *Massively Parallel Mining of Specifications for Hardware Designs* at **CAV 2026**.
 - 2026/04   Serving on the Artifact Evaluation Committee and as Sub-Reviewer for **OOPSLA 2026**.
