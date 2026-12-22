@@ -6,7 +6,7 @@ permalink: title/
 ---
 I am a third-year PhD student in Computer Science at the University of Edinburgh, advised by [**Prof. Jianyi Cheng**](https://jianyicheng.github.io/) and [**Prof. Elizabeth Polgreen**](https://polgreen.github.io/). Previously, I earned my B.S. at the University of Michigan, working with [**Prof. Yatin Manerkar**](https://web.eecs.umich.edu/~manerkar/).
 
-I work on **formal verification for real-scale AI hardware**, designing automated methods and toolchains that combine specification/invariant synthesis, whole-chip proof decomposition, and SMT/model-checking engines for RTL and HLS designs. Previously, I was an Applied Scientist Intern at AWS Annapurna Labs, formally verifying Trainium designs. Beyond research systems, I contribute core fixes to open-source verifiers (HW-CBMC, CBMC, cvc5) and have uncovered confirmed issues in commercial HLS compilers (AMD Vitis HLS).
+I work on **formal verification for real-scale hardware**, designing automated methods and toolchains that combine specification/invariant synthesis, whole-chip proof decomposition, and SMT/model-checking engines for RTL and HLS designs. Previously, I was an Applied Scientist Intern at AWS Annapurna Labs, formally verifying Trainium designs. Beyond research systems, I contribute core fixes to open-source verifiers (HW-CBMC, CBMC, cvc5) and have uncovered confirmed issues in commercial HLS compilers (AMD Vitis HLS).
 
 I welcome research collaborations and discussions across academia and industry in hardware formal verification and automated reasoning—feel free to reach out.
 
