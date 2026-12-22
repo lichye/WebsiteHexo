@@ -8,8 +8,6 @@ I am a third-year PhD student in Computer Science at the University of Edinburgh
 
 I work on **formal verification for real-scale hardware**, designing automated methods and toolchains that combine specification/invariant synthesis, whole-chip proof decomposition, and SMT/model-checking engines for RTL and HLS designs. Previously, I was an Applied Scientist Intern at AWS Annapurna Labs, formally verifying Trainium designs. Beyond research systems, I contribute core fixes to open-source verifiers (HW-CBMC, CBMC, cvc5) and have uncovered confirmed issues in commercial HLS compilers (AMD Vitis HLS).
 
-I welcome research collaborations and discussions across academia and industry in hardware formal verification and automated reasoning—feel free to reach out.
-
 ## News
 
 - 2026/12   *Unlocking Hardware Verification with Oracle Guided Synthesis* published online in **FMSD** ([Paper](https://rdcu.be/bL7sqLAfhZQa)).
