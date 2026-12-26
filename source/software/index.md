@@ -17,5 +17,6 @@ It verifies SystemVerilog natively, supports compositional whole-chip proofs (`m
 ## Components
 
 - [**malt**](https://github.com/Chip-shop/malt) — SystemVerilog specification miner (SMART / MAPminer; FMCAD 2025, CAV 2026, FMSD 2026).
+- [**vmc-check**](https://github.com/Chip-shop/vmc-check) — Formally verified Lean 4 certificate checker for hardware model checking (`vmc-bundle-v1`).
 - [**slice**](https://github.com/Chip-shop/slice) — Hardware slicing and local-verification engine.
-- **Customized tool forks** — Maintained forks of well-known model checkers and solvers ([ebmc](https://github.com/Chip-shop/ebmc), [cbmc](https://github.com/Chip-shop/cbmc), [cvc5](https://github.com/Chip-shop/cvc5), [bitwuzla](https://github.com/Chip-shop/bitwuzla), [cadical](https://github.com/Chip-shop/cadical), and [iverilog](https://github.com/Chip-shop/iverilog)) tailored for hardware verification, with fixes contributed upstream.
+- **Customized tool forks** — Maintained forks of [ebmc](https://github.com/Chip-shop/ebmc) and [cbmc](https://github.com/Chip-shop/cbmc) tailored for hardware verification, with fixes contributed upstream.
